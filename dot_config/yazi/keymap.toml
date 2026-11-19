@@ -4,3 +4,8 @@
 on   = "T"
 run  = [ "plugin toggle-pane min-parent", "plugin toggle-pane min-preview" ]
 desc = "Show only the current pane or restore"
+
+[[mgr.prepend_keymap]]
+on   = "Y"
+run  = [ "plugin toggle-pane min-parent", "plugin toggle-pane min-current" ]
+desc = "Show only the preview or restore"
