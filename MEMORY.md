@@ -36,6 +36,13 @@ first). `ya pkg install` (the run_onchange sync script) only installs what
 `package.toml` pins - a plugin removed from the pins stays in
 `~/.config/yazi/plugins/` until deleted by hand.
 
+### 2026-12-31 - btop and rustup self-modify deployed files
+btop rewrites `~/.config/btop/btop.conf` when it starts on a new version (header,
+new default options): copy the deployed file back into `dot_config/btop/`, as
+for mise. rustup appends `. "$HOME/.cargo/env"` to `.bash_profile`, `.bashrc`
+and `.zshenv` on install; on the cluster that PATH line belongs in
+`~/.zshenv.local` (machine-local, not in the repo).
+
 ### 2026-11-11 - mise lock: exact pins, not `latest` + `mise lock tool@ver`
 `mise lock tool@0.19.2` under a `tool = "latest"` request writes an entry with
 `specifiers = ["0.19.2"]`, which does not match the `latest` request: the next
