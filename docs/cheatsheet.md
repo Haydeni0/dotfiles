@@ -68,6 +68,7 @@ Daily-use keybinds and commands this dotfiles repo sets up.
 | T | Show only the file list or restore layout | toggle-pane plugin, chained min-parent + min-preview; `[1,4,4]` <-> `[0,4,0]` |
 | Y | Show only the preview or restore layout | toggle-pane plugin, chained min-parent + min-current; `[1,4,4]` <-> `[0,0,4]` |
 | m s/p/b/m/o/n | Linemode: size / permissions / birth time / mtime / owner / none | Default binds; repo starts yazi at linemode `none` (`yazi.toml`) |
+| - | Preview wraps long lines | `[preview] wrap = "yes"` (`yazi.toml`) |
 
 ## WezTerm (Mac)
 
