@@ -29,6 +29,13 @@ sha256-checked release; zsh via micromamba on Linux; zsh plugins vendored via
 
 ## Learnings
 
+### 2026-12-31 - yazi repo-local plugins; dropped pins need a manual delete
+A yazi plugin kept in this repo lives at `dot_config/yazi/plugins/<name>.yazi/main.lua`
+and is run as `plugin <name>` with no `package.toml` entry (`only-pane` is the
+first). `ya pkg install` (the run_onchange sync script) only installs what
+`package.toml` pins - a plugin removed from the pins stays in
+`~/.config/yazi/plugins/` until deleted by hand.
+
 ### 2026-11-11 - mise lock: exact pins, not `latest` + `mise lock tool@ver`
 `mise lock tool@0.19.2` under a `tool = "latest"` request writes an entry with
 `specifiers = ["0.19.2"]`, which does not match the `latest` request: the next
